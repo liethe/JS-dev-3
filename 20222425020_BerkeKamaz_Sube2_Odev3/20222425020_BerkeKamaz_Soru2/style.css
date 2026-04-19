@@ -1,0 +1,70 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #111111;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+#app {
+    width: 100%;
+    padding: 10px 12px;
+    box-sizing: border-box;
+}
+
+.kategori {
+    margin-bottom: 26px;
+}
+
+.kategori-baslik {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.film-satiri {
+    display: flex;
+    gap: 8px;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.film-satiri::-webkit-scrollbar {
+    display: none;
+}
+
+.film-kart {
+    position: relative;
+    min-width: 230px;
+    width: 230px;
+    height: 130px;
+    background-color: #222;
+    border-radius: 2px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.film-kart img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.rozet {
+    position: absolute;
+    left: 8px;
+    bottom: 8px;
+    background-color: red;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 4px 8px;
+    border-radius: 2px;
+}
+
+.film-kart:hover {
+    transform: scale(1.03);
+    transition: 0.3s;
+}
